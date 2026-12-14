@@ -72,6 +72,8 @@ Kopplingen beskrivs i [docs/wiring.md](docs/wiring.md). Kommandona för förkont
 
 Inga av filerna nedan finns i repot. De finns i det privata repot [tonybox-tech/Andersson-TV-dumps](https://github.com/tonybox-tech/Andersson-TV-dumps) (kräver behörighet).
 
+> **Vill du ha firmwarefilerna som faktiskt fungerar?** Säg bara till, så släpper Tony dem. Hör av dig via en [issue](https://github.com/tonybox-tech/Andersson-TV/issues) i det här repot.
+
 | Fil | Storlek (byte) | SHA-256 | Kommentar |
 |---|---:|---|---|
 | `L48510_remont-aud_25Q32.rar` | 3 601 965 | `bf6283c8a5a0d8be8ec4df6527df2996c15390818cefaacc018d6f44c674cc10` | Nedladdat arkiv från remont-aud.net |
