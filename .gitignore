@@ -1,0 +1,5 @@
+# Firmware-dumpar och arkiv ska inte läggas i repot
+*.bin
+*.BIN
+*.rar
+*.RAR
