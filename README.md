@@ -2,7 +2,7 @@
 
 Dokumentation av läsning och flashning av SPI-flashen i en **Andersson L48510 FHD PVR** via ISP över VGA-portens DDC-stift, med en ESP32-C3 som brygga.
 
-> Repot innehåller bara dokumentation, verktygskällkod och foton. **Inga firmware-dumpar eller arkiv finns här** – de är upphovsrättsskyddade. Filerna refereras bara med namn, storlek och SHA-256 (se [Filreferenser](#filreferenser) och [checksums.sha256](checksums.sha256)).
+> Repot innehåller bara dokumentation, verktygskällkod och foton. **Inga firmware-dumpar eller arkiv finns här** – de är upphovsrättsskyddade. Filerna refereras bara med namn, storlek och SHA-256 (se [Filreferenser](#filreferenser) och [checksums.sha256](checksums.sha256)). Dumparna finns i det **privata** repot [tonybox-tech/Andersson-TV-dumps](https://github.com/tonybox-tech/Andersson-TV-dumps).
 
 ## TV:n
 
@@ -61,7 +61,7 @@ Flashningen görs genom VGA-portens DDC-stift (ESP32-C3 GPIO20 = SDA, GPIO21 = S
 - **Lenovo ThinkPad W540** (Linux) som värddator.
 - **flashrom** nämndes, men det var inte flashrom som skrev chipet i den här körningen. flashrom är inte installerat på ThinkPaden och det finns inga flashrom-loggar i `~/tv-firmware`. Firmwarens källkod hänvisar till flashroms `mstarddc_spi`-protokoll och linux-chenxing.org:s SERDB-kommandon som referens för protokollet.
 
-Kopplingen beskrivs i [docs/wiring.md](docs/wiring.md).
+Kopplingen beskrivs i [docs/wiring.md](docs/wiring.md). Kommandona för förkontroll, ISP-läsning, skrivning och statuskontroll finns i [tools/README.md](tools/README.md).
 
 ### Säkerhet
 
@@ -70,7 +70,7 @@ Kopplingen beskrivs i [docs/wiring.md](docs/wiring.md).
 
 ## Filreferenser
 
-Inga av filerna nedan finns i repot.
+Inga av filerna nedan finns i repot. De finns i det privata repot [tonybox-tech/Andersson-TV-dumps](https://github.com/tonybox-tech/Andersson-TV-dumps) (kräver behörighet).
 
 | Fil | Storlek (byte) | SHA-256 | Kommentar |
 |---|---:|---|---|
